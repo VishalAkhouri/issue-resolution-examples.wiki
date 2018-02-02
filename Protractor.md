@@ -1,0 +1,1 @@
+Q: [What is browser.ignoreSynchronization in protractor?](https://stackoverflow.com/questions/28808463/what-is-browser-ignoresynchronization-in-protractor)
